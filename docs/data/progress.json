@@ -1,10 +1,10 @@
 {
   "start_date": "2026-10-20",
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "streak": 0,
   "total_checkins": 7,
-  "expected_days": 63,
-  "missed_days": 56,
+  "expected_days": 64,
+  "missed_days": 57,
   "missed_dates": [
     "2026-10-23",
     "2026-10-24",
@@ -61,16 +61,13 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "checked_in_today": false,
-  "completion_rate": 11.1,
+  "completion_rate": 10.9,
   "paused_dates": [],
   "calendar": [
-    {
-      "date": "2026-11-23",
-      "status": "missed"
-    },
     {
       "date": "2026-11-24",
       "status": "missed"
@@ -185,8 +182,12 @@
     },
     {
       "date": "2026-12-22",
+      "status": "missed"
+    },
+    {
+      "date": "2026-12-23",
       "status": "today"
     }
   ],
-  "updated_at": "2026-12-22T10:00:41+08:00"
+  "updated_at": "2026-12-23T09:30:40+08:00"
 }
